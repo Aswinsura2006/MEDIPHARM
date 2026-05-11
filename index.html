@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apothēka — Where Wellness Meets Craft</title>
+<meta name="description" content="Apothēka is a curated pharmacy experience offering handpicked wellness products, bespoke consultations, and artisanal health solutions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,700&family=Syne:wght@400;500;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Grain Overlay -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- Loader -->
+<div class="loader" id="loader">
+  <div class="loader-inner">
+    <div class="loader-cross">
+      <div class="cross-v"></div>
+      <div class="cross-h"></div>
+    </div>
+    <div class="loader-word">
+      <span>A</span><span>p</span><span>o</span><span>t</span><span>h</span><span>ē</span><span>k</span><span>a</span>
+    </div>
+  </div>
+</div>
+
+<!-- Navigation -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#" class="logo" id="navLogo">
+      <span class="logo-cross">✦</span>
+      <span class="logo-text">Apothēka</span>
+    </a>
+    <div class="nav-center" id="navLinks">
+      <a href="#philosophy" class="nav-link" data-text="Philosophy">Philosophy</a>
+      <a href="#offerings" class="nav-link" data-text="Offerings">Offerings</a>
+      <a href="#collection" class="nav-link" data-text="Collection">Collection</a>
+      <a href="#voices" class="nav-link" data-text="Voices">Voices</a>
+    </div>
+    <div class="nav-right">
+      <a href="#contact" class="nav-cta" id="navCta">
+        <span class="cta-text">Visit Us</span>
+        <span class="cta-arrow">→</span>
+      </a>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu">
+      <div class="menu-line"></div>
+      <div class="menu-line"></div>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Menu Overlay -->
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-inner">
+    <a href="#philosophy" class="mobile-link">Philosophy</a>
+    <a href="#offerings" class="mobile-link">Offerings</a>
+    <a href="#collection" class="mobile-link">Collection</a>
+    <a href="#voices" class="mobile-link">Voices</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+  </div>
+</div>
+
+<!-- ════════ HERO ════════ -->
+<section class="hero" id="hero">
+  <div class="hero-layout">
+    <div class="hero-left">
+      <div class="hero-eyebrow anim-reveal">
+        <span class="eyebrow-line"></span>
+        <span class="eyebrow-text">Est. 2011 — Curated Wellness</span>
+      </div>
+      <h1 class="hero-heading">
+        <span class="h-line anim-reveal" style="--d:0.1s">The Art of</span>
+        <span class="h-line h-line-italic anim-reveal" style="--d:0.25s">Healing</span>
+        <span class="h-line anim-reveal" style="--d:0.4s">Refined<span class="h-dot">.</span></span>
+      </h1>
+      <p class="hero-body anim-reveal" style="--d:0.55s">
+        We curate the world's finest wellness products with the precision of an apothecary and the soul of an artisan.
+      </p>
+      <div class="hero-actions anim-reveal" style="--d:0.7s">
+        <a href="#collection" class="btn-fill" id="heroShopBtn">
+          <span>Explore Collection</span>
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9h12M11 5l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#philosophy" class="btn-line" id="heroLearnBtn">Our Story</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-img-wrap anim-reveal-img">
+        <img src="hero.png" alt="Apothēka pharmacy interior — modern, warm, inviting" loading="eager">
+        <div class="img-overlay"></div>
+      </div>
+      <div class="hero-float-card anim-reveal" style="--d:0.8s">
+        <span class="float-num">50K+</span>
+        <span class="float-label">lives touched through<br>intentional care</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-bottom">
+    <div class="hero-stat anim-reveal" style="--d:0.6s">
+      <span class="stat-val" data-count="200">0</span><span class="stat-plus">+</span>
+      <span class="stat-lbl">Curated Products</span>
+    </div>
+    <div class="hero-stat anim-reveal" style="--d:0.7s">
+      <span class="stat-val" data-count="15">0</span><span class="stat-plus"> yrs</span>
+      <span class="stat-lbl">Trusted Excellence</span>
+    </div>
+    <div class="hero-stat anim-reveal" style="--d:0.8s">
+      <span class="stat-val" data-count="24">0</span><span class="stat-plus">/7</span>
+      <span class="stat-lbl">Expert Support</span>
+    </div>
+    <div class="scroll-hint anim-reveal" style="--d:0.9s">
+      <span class="scroll-txt">Scroll</span>
+      <div class="scroll-bar"><div class="scroll-fill"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ MARQUEE RIBBON ════════ -->
+<div class="ribbon">
+  <div class="ribbon-track">
+    <span>Prescriptions</span><span class="ribbon-sep">✦</span>
+    <span>Botanicals</span><span class="ribbon-sep">✦</span>
+    <span>Supplements</span><span class="ribbon-sep">✦</span>
+    <span>Skincare</span><span class="ribbon-sep">✦</span>
+    <span>Consultations</span><span class="ribbon-sep">✦</span>
+    <span>Apothecary</span><span class="ribbon-sep">✦</span>
+    <span>Prescriptions</span><span class="ribbon-sep">✦</span>
+    <span>Botanicals</span><span class="ribbon-sep">✦</span>
+    <span>Supplements</span><span class="ribbon-sep">✦</span>
+    <span>Skincare</span><span class="ribbon-sep">✦</span>
+    <span>Consultations</span><span class="ribbon-sep">✦</span>
+    <span>Apothecary</span><span class="ribbon-sep">✦</span>
+  </div>
+</div>
+
+<!-- ════════ PHILOSOPHY / ABOUT ════════ -->
+<section class="philosophy" id="philosophy">
+  <div class="phil-container">
+    <div class="phil-left">
+      <span class="sec-label anim-reveal">( 01 ) — Philosophy</span>
+      <h2 class="phil-heading">
+        <span class="word-anim">We</span>
+        <span class="word-anim">believe</span>
+        <span class="word-anim">medicine</span>
+        <span class="word-anim">is</span>
+        <span class="word-anim">an</span>
+        <span class="word-anim word-em">act</span>
+        <span class="word-anim">of</span>
+        <span class="word-anim word-em">care,</span>
+        <span class="word-anim">not</span>
+        <span class="word-anim">just</span>
+        <span class="word-anim">a</span>
+        <span class="word-anim word-em">transaction.</span>
+      </h2>
+    </div>
+    <div class="phil-right">
+      <div class="phil-text anim-reveal" style="--d:0.2s">
+        <p>Every product on our shelves has been hand-selected by licensed pharmacists who understand that health is deeply personal. We reject the conveyor-belt model of modern pharmacy.</p>
+        <p>Instead, we practice the ancient art of the apothecary — combining modern science with timeless wisdom, treating each person as a whole, not a symptom.</p>
+      </div>
+      <div class="phil-metrics">
+        <div class="metric anim-reveal" style="--d:0.3s">
+          <span class="metric-num">98%</span>
+          <span class="metric-lbl">Customer satisfaction</span>
+        </div>
+        <div class="metric anim-reveal" style="--d:0.4s">
+          <span class="metric-num">4.9</span>
+          <span class="metric-lbl">Average review score</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ OFFERINGS / SERVICES ════════ -->
+<section class="offerings" id="offerings">
+  <div class="off-container">
+    <span class="sec-label anim-reveal">( 02 ) — Offerings</span>
+    <h2 class="off-heading anim-reveal" style="--d:0.1s">What we do <em>differently</em></h2>
+    <div class="off-grid">
+      <article class="off-card anim-reveal" style="--d:0.15s" id="serviceRx">
+        <div class="off-card-top">
+          <span class="off-idx">01</span>
+          <div class="off-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 12h6m-3-3v6"/></svg>
+          </div>
+        </div>
+        <h3>Prescription<br>Concierge</h3>
+        <p>Automated refills, dosage tracking, and interaction alerts — managed by real pharmacists who know your name.</p>
+        <span class="off-arrow">→</span>
+      </article>
+      <article class="off-card anim-reveal" style="--d:0.25s" id="serviceConsult">
+        <div class="off-card-top">
+          <span class="off-idx">02</span>
+          <div class="off-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-3.314 3.582-6 8-6s8 2.686 8 6"/></svg>
+          </div>
+        </div>
+        <h3>Private<br>Consultations</h3>
+        <p>One-on-one video sessions with our clinical team. We listen first, advise second, and follow up always.</p>
+        <span class="off-arrow">→</span>
+      </article>
+      <article class="off-card anim-reveal" style="--d:0.35s" id="serviceDelivery">
+        <div class="off-card-top">
+          <span class="off-idx">03</span>
+          <div class="off-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg>
+          </div>
+        </div>
+        <h3>Same-Day<br>Delivery</h3>
+        <p>Order before noon. We hand-pack and dispatch with the same care as if we were delivering to family.</p>
+        <span class="off-arrow">→</span>
+      </article>
+      <article class="off-card anim-reveal" style="--d:0.45s" id="serviceWellness">
+        <div class="off-card-top">
+          <span class="off-idx">04</span>
+          <div class="off-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          </div>
+        </div>
+        <h3>Wellness<br>Programs</h3>
+        <p>Bespoke health journeys designed around your goals — from immunity to sleep to longevity protocols.</p>
+        <span class="off-arrow">→</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ COLLECTION / PRODUCTS ════════ -->
+<section class="collection" id="collection">
+  <div class="coll-header">
+    <span class="sec-label anim-reveal">( 03 ) — Collection</span>
+    <h2 class="coll-heading anim-reveal" style="--d:0.1s">Handpicked<br><em>essentials</em></h2>
+  </div>
+  <div class="coll-scroll" id="collScroll">
+    <div class="coll-track">
+      <div class="prod-card" id="product1">
+        <div class="prod-visual" style="--accent: #c8a87c;">
+          <svg class="prod-svg" viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width=".75"><circle cx="40" cy="40" r="30"/><path d="M32 40h16m-8-8v16"/></svg>
+          <span class="prod-tag">Bestseller</span>
+        </div>
+        <div class="prod-details">
+          <span class="prod-category">Vitamins</span>
+          <h3>Vitamin D3<br>Complex</h3>
+          <p>High-potency sunshine vitamin for bone & immune resilience</p>
+          <div class="prod-bottom">
+            <span class="prod-price">$24<sup>.99</sup></span>
+            <button class="prod-btn" aria-label="Add Vitamin D3 to cart">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14m-7-7h14"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="prod-card" id="product2">
+        <div class="prod-visual" style="--accent: #8b6e5a;">
+          <svg class="prod-svg" viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width=".75"><path d="M40 15c-8 0-15 6-15 14 0 12 15 26 15 26s15-14 15-26c0-8-7-14-15-14z"/></svg>
+          <span class="prod-tag">New</span>
+        </div>
+        <div class="prod-details">
+          <span class="prod-category">Heart Health</span>
+          <h3>Omega-3<br>Fish Oil</h3>
+          <p>Ultra-pure omega-3 sourced from Norwegian cold waters</p>
+          <div class="prod-bottom">
+            <span class="prod-price">$32<sup>.99</sup></span>
+            <button class="prod-btn" aria-label="Add Omega-3 to cart">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14m-7-7h14"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="prod-card" id="product3">
+        <div class="prod-visual" style="--accent: #a67c52;">
+          <svg class="prod-svg" viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width=".75"><circle cx="40" cy="40" r="10"/><path d="M40 10v10m0 40v-10M10 40h10m40 0h-10M18.8 18.8l7 7m28.4 28.4-7-7M61.2 18.8l-7 7M18.8 61.2l7-7"/></svg>
+          <span class="prod-tag">Popular</span>
+        </div>
+        <div class="prod-details">
+          <span class="prod-category">Immunity</span>
+          <h3>Immune<br>Shield Pro</h3>
+          <p>Zinc, Elderberry & Vitamin C in a clinical-strength blend</p>
+          <div class="prod-bottom">
+            <span class="prod-price">$28<sup>.99</sup></span>
+            <button class="prod-btn" aria-label="Add Immune Shield to cart">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14m-7-7h14"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="prod-card" id="product4">
+        <div class="prod-visual" style="--accent: #7a6e65;">
+          <svg class="prod-svg" viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width=".75"><path d="M55 35A15 15 0 1025 45a15.1 15.1 0 0030-10z"/></svg>
+          <span class="prod-tag">Restful</span>
+        </div>
+        <div class="prod-details">
+          <span class="prod-category">Sleep</span>
+          <h3>Sleep Well<br>Capsules</h3>
+          <p>Melatonin + Magnesium glycinate for deep, restorative rest</p>
+          <div class="prod-bottom">
+            <span class="prod-price">$19<sup>.99</sup></span>
+            <button class="prod-btn" aria-label="Add Sleep Well to cart">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14m-7-7h14"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="prod-card" id="product5">
+        <div class="prod-visual" style="--accent: #b09070;">
+          <svg class="prod-svg" viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width=".75"><path d="M40 15v10m0 30v10M15 40h10m30 0h10"/><circle cx="40" cy="40" r="12"/></svg>
+          <span class="prod-tag">Energizing</span>
+        </div>
+        <div class="prod-details">
+          <span class="prod-category">Energy</span>
+          <h3>Daily Energy<br>Boost</h3>
+          <p>Activated B-Complex for sustained, jitter-free natural energy</p>
+          <div class="prod-bottom">
+            <span class="prod-price">$21<sup>.99</sup></span>
+            <button class="prod-btn" aria-label="Add Energy Boost to cart">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14m-7-7h14"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ VOICES / TESTIMONIALS ════════ -->
+<section class="voices" id="voices">
+  <div class="voices-container">
+    <span class="sec-label anim-reveal">( 04 ) — Voices</span>
+    <h2 class="voices-heading anim-reveal" style="--d:0.1s">Words from our <em>community</em></h2>
+    <div class="voices-grid">
+      <blockquote class="voice-card anim-reveal" style="--d:0.15s">
+        <p class="voice-quote">"Apothēka completely changed how I think about my health. It's not a pharmacy — it's a sanctuary."</p>
+        <footer class="voice-author">
+          <div class="author-initial" style="--c: #c8a87c;">S</div>
+          <div class="author-info">
+            <cite>Sarah Chen</cite>
+            <span>Member since 2022</span>
+          </div>
+        </footer>
+      </blockquote>
+      <blockquote class="voice-card voice-card-featured anim-reveal" style="--d:0.25s">
+        <p class="voice-quote">"When my son had a midnight fever, they delivered within the hour. These people genuinely care."</p>
+        <footer class="voice-author">
+          <div class="author-initial" style="--c: #8b6e5a;">M</div>
+          <div class="author-info">
+            <cite>Michael Torres</cite>
+            <span>Member since 2021</span>
+          </div>
+        </footer>
+      </blockquote>
+      <blockquote class="voice-card anim-reveal" style="--d:0.35s">
+        <p class="voice-quote">"The consultation was unlike anything I've experienced. Thorough, patient, and deeply human."</p>
+        <footer class="voice-author">
+          <div class="author-initial" style="--c: #a67c52;">A</div>
+          <div class="author-info">
+            <cite>Aisha Patel</cite>
+            <span>Member since 2023</span>
+          </div>
+        </footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ CTA ════════ -->
+<section class="cta-section" id="contact">
+  <div class="cta-container">
+    <div class="cta-deco-line"></div>
+    <h2 class="cta-heading anim-reveal">Begin your journey<br>toward <em>intentional</em> health</h2>
+    <p class="cta-sub anim-reveal" style="--d:0.1s">Join 50,000+ people who chose a different kind of pharmacy.</p>
+    <form class="cta-form anim-reveal" style="--d:0.2s" onsubmit="return false;">
+      <input type="email" placeholder="Your email address" class="cta-input" id="ctaEmail" aria-label="Email" required>
+      <button type="submit" class="btn-fill btn-fill-lg" id="ctaSubmit">
+        <span>Get Started</span>
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9h12M11 5l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </form>
+    <p class="cta-fine anim-reveal" style="--d:0.3s">No credit card · Free first consultation · Cancel anytime</p>
+  </div>
+</section>
+
+<!-- ════════ FOOTER ════════ -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#" class="logo"><span class="logo-cross">✦</span><span class="logo-text">Apothēka</span></a>
+        <p>The art of healing, refined. A curated pharmacy for those who believe health deserves craft.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="f-col">
+          <h4>Shop</h4>
+          <a href="#">Prescriptions</a><a href="#">Vitamins</a><a href="#">Supplements</a><a href="#">Skincare</a>
+        </div>
+        <div class="f-col">
+          <h4>Company</h4>
+          <a href="#">About</a><a href="#">Careers</a><a href="#">Journal</a><a href="#">Press</a>
+        </div>
+        <div class="f-col">
+          <h4>Help</h4>
+          <a href="#">Support</a><a href="#">Contact</a><a href="#">Privacy</a><a href="#">Terms</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Apothēka. All rights reserved.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram">Ig</a>
+        <a href="#" aria-label="Twitter">Tw</a>
+        <a href="#" aria-label="LinkedIn">Li</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
